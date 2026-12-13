@@ -6,3 +6,4 @@ A handwritten digit classification project using a Multilayer Perceptron (MLP) t
 ## 2. Train the MLP
 ## 3. Evaluate the model
 ## 4. Run the drawing application
+## 5. Predict from an image file (optional)
